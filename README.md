@@ -3,7 +3,7 @@
 **Dependency-free PCAP threat hunting: port scans, ping sweeps, DNS tunneling and C2 beaconing — mapped to MITRE ATT&CK.**
 
 ![CI](https://github.com/Abdulrhman-rehaili/net-hunter/actions/workflows/ci.yml/badge.svg)
-![Python](https://img.shields.io/badge/python-3.9%2B-blue)
+![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![Dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)
 
 During an incident you are often handed a packet capture and one question: *what happened on the wire?* `net-hunter` answers that from the command line. It ships with its **own PCAP parser written from scratch** (Ethernet → 802.1Q → IPv4 → TCP/UDP/ICMP → DNS) so every header offset is visible and explained in code — no Scapy, no tshark.
